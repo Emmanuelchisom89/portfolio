@@ -52,15 +52,15 @@ const Hero = () => {
             variants={fadeInUp}
             className="font-heading text-xl sm:text-2xl mt-4 text-gray-700 dark:text-gray-300"
           >
-            Software Engineer & Frontend Specialist
+            Full Stack Developer
           </motion.h2>
 
           <motion.p
             variants={fadeInUp}
             className="font-body text-gray-600 dark:text-gray-400 mt-6 max-w-xl mx-auto md:mx-0"
           >
-            I design and build modern, responsive web applications with clean
-            user experiences and scalable architecture.
+            I build modern, scalable web applications, from intuitive user
+            interfaces to robust backend systems APIs.
           </motion.p>
 
           {/* Image / Visual */}

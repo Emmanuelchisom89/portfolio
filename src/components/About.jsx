@@ -68,11 +68,7 @@ const About = () => {
             variants={slideFadeIn("up", 0.55)}
             className="text-start font-body text-gray-600 dark:text-gray-400 mt-6 max-w-xl"
           >
-            {/* I am a passionate software engineer with experience building modern,
-            scalable web applications. I focus on creating clean user
-            experiences, writing maintainable code, and solving real-world
-            problems with technology. */}
-            I am a passionate Frontend Developer specializing in modern web
+            {/* I am a passionate Frontend Developer specializing in modern web
             applications using React and Next.js, with a strong focus on
             performance, scalability, and user experience. Proven ability to
             develop real-world applications including e-commerce platforms,
@@ -80,7 +76,22 @@ const About = () => {
             in performance, responsiveness, and overall user experience. I am
             also Familiar with full-stack development using Prisma and
             PostgreSQL. Passionate about building fast, reliable web
-            applications that deliver real value to users and businesses.
+            applications that deliver real value to users and businesses. */}
+            I'm a Full-Stack Developer passionate about designing and building
+            modern web applications that solve real-world problems. I work
+            across the entire development stack, combining intuitive, responsive
+            user interfaces with robust backend systems and scalable database
+            architectures. On the frontend, I work with React, Next.js,
+            TypeScript and Tailwind CSS to create seamless user experiences. On
+            the backend, I build RESTful APIs, authentication systems and
+            server-side applications using Node.js, Express.js and NestJS, with
+            PostgreSQL and Prisma ORM for reliable data management. My
+            experience includes developing e-commerce platforms, business
+            management systems, dashboards and applications with complex
+            workflows, role-based access control and third-party integrations. I
+            care about writing clean, maintainable code and building
+            applications that prioritize performance, security, scalability and
+            user experience.
           </motion.p>
 
           {/* Desktop Stats */}

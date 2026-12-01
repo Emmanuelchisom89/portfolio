@@ -139,7 +139,7 @@ const skillsData = [
   {
     img: "/back.png",
     title: "Backend Development",
-    skills: ["Node.js", "Express"],
+    skills: ["Node.js", "Express", "NestJS"],
   },
   {
     img: "/backend.png",
